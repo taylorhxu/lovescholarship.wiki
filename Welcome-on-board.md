@@ -23,4 +23,5 @@ Facebook主页：https://www.facebook.com/preview2011
 组委会邮箱：love.scholarship@gmail.com (所有关于活动的问题都可以发送到这个邮箱，并且每次与同学的邮件联系都请cc 组委会邮箱，将学生给你的对话cc备份，这是为了方便以后组委会核实服务环节中学生出现的投诉。）
 
 NGO组邮箱：love.scholarship.ngo@gmail.com （联系NGO时所用的邮箱，如果你有可靠的NGO介绍，也可以发送邮件到这个邮箱，NGO组的同学会与你联系的）
+
 技术组邮箱：taylor.h.xu@gmail.com （技术组Taylor，关于网站的事情比如更新资料／更换照片等问题都可以邮件Taylor ）
