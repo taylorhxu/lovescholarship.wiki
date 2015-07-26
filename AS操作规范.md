@@ -16,7 +16,7 @@
 
 3）给学生看的参与者须知： http://www.lovescholarship.org/%E5%8F%82%E4%B8%8E%E8%80%85%E9%A1%BB%E7%9F%A5/
 
-3. AS
+### AS general information
 
 1）Appointment Session不改具体论文，但欢迎同学们讨论考试经验。改论文以及后续线上辅导请通过Booking system“我要改论文”订购。
 
